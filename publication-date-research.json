@@ -1,0 +1,317 @@
+{
+  "checked_on": "2026-11-27",
+  "display_convention": "Publication dates used in acceptance-style news at user request; these are not verified acceptance dates.",
+  "papers": [
+    {
+      "index": 0,
+      "title": "Occlusion-Robust fish individual identification: a multi-model video recognition framework for complex underwater environments",
+      "date": [
+        2026,
+        10,
+        1
+      ],
+      "display": "Oct 2026",
+      "date_kind": "published-online",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0168169926010847",
+      "doi": "10.1016/j.compag.2026.112486",
+      "note": "Available online 1 October 2026; subsequent issue date is February 2027.",
+      "paper_url": "https://doi.org/10.1016/j.compag.2026.112486"
+    },
+    {
+      "index": 1,
+      "title": "Adaptive layerwise personalized federated learning for efficient financial text analysis",
+      "date": [
+        2026,
+        10
+      ],
+      "display": "Oct 2026",
+      "date_kind": "published-print",
+      "source": "https://api.crossref.org/works/10.1016/j.neucom.2026.134290",
+      "doi": "10.1016/j.neucom.2026.134290",
+      "note": "Publisher-deposited Crossref publication metadata.",
+      "paper_url": "https://doi.org/10.1016/j.neucom.2026.134290"
+    },
+    {
+      "index": 2,
+      "title": "FedDHP: Dual-Head Prior-Aware Distillation for Global Generalization and Personalized Adaptation in Federated Learning",
+      "date": [
+        2026,
+        8
+      ],
+      "display": "Aug 2026",
+      "date_kind": "accepted",
+      "source": "author-confirmed",
+      "doi": "10.1016/j.eswa.2026.133498",
+      "note": "Date confirmed by the author in chat on 2026-11-27.",
+      "previous_verification": {
+        "date": [
+          2027,
+          1
+        ],
+        "date_kind": "published-print",
+        "source": "https://api.crossref.org/works/10.1016/j.eswa.2026.133498",
+        "note": "January 2027 is the scheduled issue date, not a verified acceptance or online-publication date."
+      },
+      "paper_url": "https://doi.org/10.1016/j.eswa.2026.133498"
+    },
+    {
+      "index": 3,
+      "title": "COZO: A Secure and Efficient Blockchain-Enhanced Federated Learning Paradigm with Optimized Storage and Equitable Contribution Valuation",
+      "date": [
+        2026,
+        6
+      ],
+      "display": "Jun 2026",
+      "date_kind": "published-print",
+      "source": "https://api.crossref.org/works/10.1016/j.future.2025.108362",
+      "doi": "10.1016/j.future.2025.108362",
+      "note": "Publisher-deposited Crossref publication metadata.",
+      "paper_url": "https://doi.org/10.1016/j.future.2025.108362"
+    },
+    {
+      "index": 4,
+      "title": "LLM-confidence reranker: A training-free approach for enhancing retrieval-augmented generation systems",
+      "date": [
+        2026,
+        6
+      ],
+      "display": "Jun 2026",
+      "date_kind": "published-print",
+      "source": "https://api.crossref.org/works/10.1016/j.eswa.2026.131627",
+      "doi": "10.1016/j.eswa.2026.131627",
+      "note": "Publisher-deposited Crossref publication metadata.",
+      "paper_url": "https://doi.org/10.1016/j.eswa.2026.131627"
+    },
+    {
+      "index": 5,
+      "title": "LightRA: Lightweight Residual Attention for Adaptation of Vision-Language Models",
+      "date": [
+        2026,
+        6
+      ],
+      "display": "Jun 2026",
+      "date_kind": "publication-date",
+      "source": "author-confirmed",
+      "doi": "10.1109/tmm.2026.3676654",
+      "note": "Date confirmed by the author in chat on 2026-11-27.",
+      "previous_verification": {
+        "date": [
+          2026
+        ],
+        "date_kind": "published-print",
+        "source": "https://api.crossref.org/works/10.1109/tmm.2026.3676654",
+        "note": "Publisher metadata gives 2026 only. IEEE page inaccessible; third-party Jan 1 and DOI creation date are not verified publication months."
+      },
+      "paper_url": "https://doi.org/10.1109/TMM.2026.3676654"
+    },
+    {
+      "index": 6,
+      "title": "Rethinking sparse supervision on federated long-tailed learning",
+      "date": [
+        2026,
+        6
+      ],
+      "display": "Jun 2026",
+      "date_kind": "published-print",
+      "source": "https://api.crossref.org/works/10.1016/j.knosys.2026.115819",
+      "doi": "10.1016/j.knosys.2026.115819",
+      "note": "Publisher-deposited Crossref publication metadata.",
+      "paper_url": "https://doi.org/10.1016/j.knosys.2026.115819"
+    },
+    {
+      "index": 7,
+      "title": "LogCALM: A Log-based Causal Discovery and Semantic Modeling Approach for Network Fault Diagnosis",
+      "date": [
+        2026,
+        3
+      ],
+      "display": "Mar 2026",
+      "date_kind": "published-print",
+      "source": "https://api.crossref.org/works/10.1016/j.eswa.2025.130553",
+      "doi": "10.1016/j.eswa.2025.130553",
+      "note": "Publisher-deposited Crossref publication metadata.",
+      "paper_url": "https://doi.org/10.1016/j.eswa.2025.130553"
+    },
+    {
+      "index": 8,
+      "title": "Dynamic audio–visual fusion for accurate fish feeding intensity recognition in recirculating aquaculture environments",
+      "date": [
+        2026,
+        2,
+        18
+      ],
+      "display": "Feb 2026",
+      "date_kind": "published-online",
+      "source": "https://api.crossref.org/works/10.1007/s10499-026-02487-1",
+      "doi": "10.1007/s10499-026-02487-1",
+      "note": "Publisher-deposited Crossref publication metadata.",
+      "paper_url": "https://doi.org/10.1007/s10499-026-02487-1"
+    },
+    {
+      "index": 9,
+      "title": "Federated Learning on Heterogeneous and Long-Tailed Data via Disentangled Representation",
+      "date": [
+        2026,
+        1
+      ],
+      "display": "Jan 2026",
+      "date_kind": "published-print",
+      "source": "https://api.crossref.org/works/10.1109/tmc.2025.3600767",
+      "doi": "10.1109/tmc.2025.3600767",
+      "note": "Publisher-deposited Crossref publication metadata.",
+      "paper_url": "https://doi.org/10.1109/tmc.2025.3600767"
+    },
+    {
+      "index": 10,
+      "title": "PerioDformer: Periodic Disposition Enhanced Transformer for Times Series Forecasting",
+      "date": [
+        2025,
+        10
+      ],
+      "display": "Oct 2025",
+      "date_kind": "published-print",
+      "source": "https://api.crossref.org/works/10.1016/j.knosys.2025.114088",
+      "doi": "10.1016/j.knosys.2025.114088",
+      "note": "Publisher-deposited Crossref publication metadata.",
+      "paper_url": "https://doi.org/10.1016/j.knosys.2025.114088"
+    },
+    {
+      "index": 11,
+      "title": "联邦长尾学习研究综述",
+      "date": [
+        2025,
+        4
+      ],
+      "display": "Apr 2025",
+      "date_kind": "publication-date",
+      "source": "author-confirmed",
+      "doi": null,
+      "note": "Date confirmed by the author in chat on 2026-11-27.",
+      "previous_verification": {
+        "date": [
+          2025
+        ],
+        "date_kind": "issue-year",
+        "source": "https://www.computerjournals.net/cn/simple_view_abstract.aspx?aid=2A78978385B0DB6A9BE9118EA6161E53&cid=8240383F08CE46C8B05036380D75B607&eid=4FBF7A066D63EF1A&iid=2A78978385B0DB6A9BE9118EA6161E53&jid=440BC8E95CA3A25538E9C99B29BC72F4&pcid=5B3AB970F71A803DEACDC0559115BFCF0A068CD97DD29835&reference_num=&referenced_num=0&sid=EEAFC972BAD75B1F&yid=E6A891D2134F30C0",
+        "note": "2025 volume 48 issue 4 verified; month not explicitly verified. Do not equate issue number with month."
+      },
+      "paper_url": "https://www.computerjournals.net/cn/simple_view_abstract.aspx?aid=2A78978385B0DB6A9BE9118EA6161E53&cid=8240383F08CE46C8B05036380D75B607&eid=4FBF7A066D63EF1A&iid=2A78978385B0DB6A9BE9118EA6161E53&jid=440BC8E95CA3A25538E9C99B29BC72F4&pcid=5B3AB970F71A803DEACDC0559115BFCF0A068CD97DD29835&reference_num=&referenced_num=0&sid=EEAFC972BAD75B1F&yid=E6A891D2134F30C0"
+    },
+    {
+      "index": 12,
+      "title": "Federated Learning with complete service commitment of data heterogeneity",
+      "date": [
+        2025,
+        2
+      ],
+      "display": "Feb 2025",
+      "date_kind": "published-print",
+      "source": "https://api.crossref.org/works/10.1016/j.knosys.2024.112937",
+      "doi": "10.1016/j.knosys.2024.112937",
+      "note": "Publisher-deposited Crossref publication metadata.",
+      "paper_url": "https://doi.org/10.1016/j.knosys.2024.112937"
+    },
+    {
+      "index": 13,
+      "title": "Exploring amplified heterogeneity arising from heavy-tailed distributions in federated learning",
+      "date": [
+        2024,
+        12
+      ],
+      "display": "Dec 2024",
+      "date_kind": "published-print",
+      "source": "https://api.crossref.org/works/10.1109/tmc.2024.3398052",
+      "doi": "10.1109/tmc.2024.3398052",
+      "note": "Publisher-deposited Crossref publication metadata.",
+      "paper_url": "https://doi.org/10.1109/tmc.2024.3398052"
+    },
+    {
+      "index": 14,
+      "title": "iDetector: A novel real-time intrusion detection solution for IoT networks",
+      "date": [
+        2024,
+        10,
+        1
+      ],
+      "display": "Oct 2024",
+      "date_kind": "published-print",
+      "source": "https://api.crossref.org/works/10.1109/jiot.2024.3416746",
+      "doi": "10.1109/jiot.2024.3416746",
+      "note": "Publisher-deposited Crossref publication metadata.",
+      "paper_url": "https://doi.org/10.1109/jiot.2024.3416746"
+    },
+    {
+      "index": 15,
+      "title": "Fish density estimation with multi-scale context enhanced convolutional neural network",
+      "date": [
+        2019,
+        9
+      ],
+      "display": "Sep 2019",
+      "date_kind": "published-print",
+      "source": "https://api.crossref.org/works/10.23919/jcin.2019.8917888",
+      "doi": "10.23919/jcin.2019.8917888",
+      "note": "Publisher-deposited Crossref publication metadata.",
+      "paper_url": "https://doi.org/10.23919/jcin.2019.8917888"
+    },
+    {
+      "index": 16,
+      "title": "FedCART: Tackling Long-Tailed Distributions in Federated Adversarial Training via Classifier Refinement",
+      "date": [
+        2026,
+        6
+      ],
+      "display": "Jun 2026",
+      "date_kind": "proceedings",
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/html/Qin_FedCART_Tackling_Long-Tailed_Distributions_in_Federated_Adversarial_Training_via_Classifier_CVPR_2026_paper.html",
+      "doi": null,
+      "note": "Month and year explicitly provided in official CVF BibTeX.",
+      "paper_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Qin_FedCART_Tackling_Long-Tailed_Distributions_in_Federated_Adversarial_Training_via_Classifier_CVPR_2026_paper.html"
+    },
+    {
+      "index": 17,
+      "title": "Financial Fraud Defense Strategy based on Gradient Compensated Asynchronous Federated Learning",
+      "date": [
+        2024,
+        10,
+        10
+      ],
+      "display": "Oct 2024",
+      "date_kind": "published-print",
+      "source": "https://api.crossref.org/works/10.1109/icpads63350.2024.00030",
+      "doi": "10.1109/icpads63350.2024.00030",
+      "note": "Publisher-deposited Crossref publication metadata.",
+      "paper_url": "https://doi.org/10.1109/icpads63350.2024.00030"
+    },
+    {
+      "index": 18,
+      "title": "K asynchronous federated learning with cosine similarity based aggregation on non-IID data",
+      "date": [
+        2024,
+        2,
+        27
+      ],
+      "display": "Feb 2024",
+      "date_kind": "published-online",
+      "source": "https://api.crossref.org/works/10.1007/978-981-97-0811-6_26",
+      "doi": "10.1007/978-981-97-0811-6_26",
+      "note": "Publisher-deposited Crossref publication metadata.",
+      "paper_url": "https://doi.org/10.1007/978-981-97-0811-6_26"
+    },
+    {
+      "index": 19,
+      "title": "Fish behavior analysis based on computer vision: a survey",
+      "date": [
+        2019,
+        9,
+        13
+      ],
+      "display": "Sep 2019",
+      "date_kind": "published-online",
+      "source": "https://api.crossref.org/works/10.1007/978-981-15-0121-0_10",
+      "doi": "10.1007/978-981-15-0121-0_10",
+      "note": "Publisher-deposited Crossref publication metadata.",
+      "paper_url": "https://doi.org/10.1007/978-981-15-0121-0_10"
+    }
+  ]
+}
